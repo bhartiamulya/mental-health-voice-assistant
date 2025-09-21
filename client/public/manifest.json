@@ -1,0 +1,43 @@
+{
+  "short_name": "Voice Assistant",
+  "name": "Mental Health Voice Assistant",
+  "icons": [
+    {
+      "src": "favicon.ico",
+      "sizes": "64x64 32x32 24x24 16x16",
+      "type": "image/x-icon"
+    },
+    {
+      "src": "logo192.png",
+      "type": "image/png",
+      "sizes": "192x192"
+    },
+    {
+      "src": "logo512.png",
+      "type": "image/png",
+      "sizes": "512x512"
+    }
+  ],
+  "start_url": ".",
+  "display": "standalone",
+  "theme_color": "#6a5acd",
+  "background_color": "#f8f9fa",
+  "orientation": "portrait",
+  "description": "An offline voice assistant for mental health support",
+  "categories": ["health", "lifestyle", "wellbeing"],
+  "screenshots": [],
+  "shortcuts": [
+    {
+      "name": "Start Voice Assistant",
+      "short_name": "Assistant",
+      "description": "Open the voice assistant",
+      "url": "/"
+    },
+    {
+      "name": "Breathing Exercise",
+      "short_name": "Breathe",
+      "description": "Start a breathing exercise",
+      "url": "/?exercise=breathing"
+    }
+  ]
+}
