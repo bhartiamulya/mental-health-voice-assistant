@@ -6,6 +6,7 @@ import GroundingExercise from './components/GroundingExercise';
 import Affirmations from './components/Affirmations';
 import Settings from './components/Settings';
 import JournalPage from './components/JournalPage';
+import MoodTracker from './components/MoodTracker';
 import { BrowserRouter as Router, Routes, Route } from 'react-router-dom';
 import { VoiceContextProvider } from './contexts/VoiceContext';
 import { ThemeContextProvider } from './contexts/ThemeContext';
@@ -18,7 +19,9 @@ import {
   FaCog,
   FaTrashAlt,
   FaHistory,
-  FaSeedling
+  FaSeedling,
+  FaBook,
+  FaChartLine
 } from 'react-icons/fa';
 
 function App() {
@@ -67,6 +70,20 @@ function App() {
                       Affirmations
                     </button>
                     <button 
+                      className={activeComponent === 'moodtracker' ? 'active' : ''} 
+                      onClick={() => setActiveComponent('moodtracker')}
+                    >
+                      <FaChartLine style={{ marginRight: 'var(--space-xs)' }} />
+                      Mood Tracker
+                    </button>
+                    <button 
+                      className={activeComponent === 'journal' ? 'active' : ''} 
+                      onClick={() => setActiveComponent('journal')}
+                    >
+                      <FaBook style={{ marginRight: 'var(--space-xs)' }} />
+                      Journal
+                    </button>
+                    <button 
                       className={activeComponent === 'settings' ? 'active' : ''} 
                       onClick={() => setActiveComponent('settings')}
                     >
@@ -80,6 +97,8 @@ function App() {
                   {activeComponent === 'breathing' && <BreathingExercise />}
                   {activeComponent === 'grounding' && <GroundingExercise />}
                   {activeComponent === 'affirmations' && <Affirmations />}
+                  {activeComponent === 'moodtracker' && <MoodTracker />}
+                  {activeComponent === 'journal' && <JournalPage />}
                   {activeComponent === 'settings' && <Settings />}
                 </main>
                 <footer>
